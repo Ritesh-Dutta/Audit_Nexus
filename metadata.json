@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Audit Nexus",
+  "description": "An AI-powered business process visualization and audit analytics dashboard using Gemini 2.5 and Veo.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
